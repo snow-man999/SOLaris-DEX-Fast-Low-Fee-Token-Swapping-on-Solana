@@ -3,8 +3,6 @@ SOLaris DEX is a dApp Token Swapping website, powered by Solana network, offerin
 
 ## Vercel Website
 [https://solaris-dex.vercel.app/](https://solaris-dex.vercel.app/)
-## Demo Video
-[https://youtu.be/822BrHlhOZU](https://youtu.be/822BrHlhOZU)
 
 ## Languages and Frameworks Used
 - **Languages**: TypeScript, JavaScript
